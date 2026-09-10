@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0",
-  "download_url": "",
-  "sha256": "",
-  "notes": "",
+  "version": "0.3.0",
+  "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.3.0/MiDiagTool-v0.3.0.exe",
+  "sha256": "93250c06857d171b5fb5fad90cc5b3027e4aaaf82e797f1a5bfa2c91d2e6901c",
+  "notes": "添加自动更新功能",
   "min_version": "0.0.0"
 }
