@@ -1,0 +1,7 @@
+/midiag/version.json
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: application/json
+
+/*/version.json
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: application/json
