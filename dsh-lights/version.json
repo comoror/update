@@ -1,7 +1,7 @@
 {
-  "version": "0.1.6",
-  "download_url": "https://github.com/comoror/dsh-lights/releases/download/v0.1.6/dsh-lights-0.1.6.exe",
-  "sha256": "af8a1c00bbbec60f803a56b02053c87f0162b09beaad107a7f9b13abae4b0920",
-  "notes": "下载目录自动回退，每日只检查一次",
+  "version": "0.1.7",
+  "download_url": "https://github.com/comoror/dsh-lights/releases/download/v0.1.7/dsh-lights-0.1.7.exe",
+  "sha256": "83b3e6d81286f47b38d190b5fb300b3563acd7fbdb0ed5a2d2bbdebc676f8d33",
+  "notes": "已下载过的版本直接启动，不重复下载",
   "min_version": "0.0.0"
 }
