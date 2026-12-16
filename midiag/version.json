@@ -2,6 +2,6 @@
   "version": "0.4.1",
   "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.4.1/MiDiagTool-v0.4.1.exe",
   "sha256": "5e5c1eb9e31e8e73774b450af713d54b362b8c75cfdc32b1c9fe9004b8f714ba",
-  "notes": "0.3.0 至 0.4.1 更新内容：1）新增「超级小爱」日志收集；2）系统信息与事件日志改为默认收集，移除界面复选框；3）新增硬件驱动日志 setupapi.dev.log 默认收集；4）更新弹窗不再展示变更说明。",
+  "notes": "",
   "min_version": "0.0.0"
 }
