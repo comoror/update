@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
-  "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.4.1/MiDiagTool-v0.4.1.exe",
-  "sha256": "5e5c1eb9e31e8e73774b450af713d54b362b8c75cfdc32b1c9fe9004b8f714ba",
+  "version": "0.4.2",
+  "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.4.2/MiDiagTool-v0.4.2.exe",
+  "sha256": "aae32c018c93df97b38a7e5d4936b528b2f8c21daf852e0180dd7d2dadcc4afe",
   "notes": "",
   "min_version": "0.0.0"
 }
