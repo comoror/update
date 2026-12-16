@@ -1,7 +1,7 @@
 {
   "version": "0.4.1",
   "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.4.1/MiDiagTool-v0.4.1.exe",
-  "sha256": "00257d80c7df13d2cd5cecf9e29876a59ece80cadd360042dfd17c9c92751cdb",
-  "notes": "补齐 0.4.0 遗漏的两项改动：系统信息与事件日志改为默认收集并移除复选框；新增硬件 setupapi.dev.log 默认收集；含超级小爱日志收集",
+  "sha256": "5e5c1eb9e31e8e73774b450af713d54b362b8c75cfdc32b1c9fe9004b8f714ba",
+  "notes": "v0.4.1：系统信息与事件日志改为默认收集并移除界面对应复选框；新增硬件 setupapi.dev.log 默认收集；更新弹窗仅展示版本号，不再展示变更说明；含超级小爱日志收集。",
   "min_version": "0.0.0"
 }
