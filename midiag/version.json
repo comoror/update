@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.3.0/MiDiagTool-v0.3.0.exe",
-  "sha256": "93250c06857d171b5fb5fad90cc5b3027e4aaaf82e797f1a5bfa2c91d2e6901c",
-  "notes": "添加自动更新功能",
+  "version": "0.4.0",
+  "download_url": "https://github.com/comoror/update/releases/download/midiag-v0.4.0/MiDiagTool-v0.4.0.exe",
+  "sha256": "dafe140b5d7063342c0daabeb68c9044e81445ad1485a5193b9fa1e2fd6443f9",
+  "notes": "新增超级小爱日志收集；系统信息与事件日志改为默认收集；默认收集硬件 setupapi.dev.log",
   "min_version": "0.0.0"
 }
